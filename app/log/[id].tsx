@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { View, Text, TextInput, Pressable, StyleSheet, FlatList, KeyboardAvoidingView, Platform } from "react-native";
 import { useLocalSearchParams, useFocusEffect, Stack } from "expo-router";
-import { useVideoPlayer, VideoView } from "expo-av";
+import { useVideoPlayer, VideoView } from "expo-video";
 import { supabase } from "@/lib/supabase";
 import { useAuth } from "../_layout";
 import { LogEntry, Comment } from "@/lib/types";

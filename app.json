@@ -10,7 +10,9 @@
     "splash": {
       "backgroundColor": "#0B0B0F"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.chronovlog.app",
@@ -25,7 +27,10 @@
       "adaptiveIcon": {
         "backgroundColor": "#0B0B0F"
       },
-      "permissions": ["CAMERA", "RECORD_AUDIO"]
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
     },
     "plugins": [
       [
@@ -35,7 +40,8 @@
           "microphonePermission": "Chronovlog needs microphone access to record sound in your Logs."
         }
       ],
-      "expo-router"
+      "expo-router",
+      "expo-video"
     ],
     "extra": {
       "router": {
