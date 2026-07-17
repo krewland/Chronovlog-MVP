@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Chronovlog",
-    "slug": "chronovlog",
+    "slug": "chronovlog-mvp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -19,7 +19,8 @@
       "infoPlist": {
         "NSCameraUsageDescription": "Chronovlog needs camera access to record your daily Logs and Zips.",
         "NSMicrophoneUsageDescription": "Chronovlog needs microphone access to record sound in your Logs.",
-        "NSPhotoLibraryAddUsageDescription": "Chronovlog can save your Logs to your photo library if you choose to."
+        "NSPhotoLibraryAddUsageDescription": "Chronovlog can save your Logs to your photo library if you choose to.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -29,7 +30,9 @@
       },
       "permissions": [
         "CAMERA",
-        "RECORD_AUDIO"
+        "RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "plugins": [
@@ -40,17 +43,16 @@
           "microphonePermission": "Chronovlog needs microphone access to record sound in your Logs."
         }
       ],
-      "expo-router",
-      "expo-video"
+      "expo-router"
     ],
     "extra": {
       "router": {
         "origin": false
       },
       "eas": {
-        "projectId": "9a232a9c-b908-429c-9120-f993292dc8a4"
+        "projectId": "c902b3da-84d7-4a67-80c8-508eabb04da1"
       }
     },
-    "owner": "chronovlog"
+    "owner": "krewland"
   }
 }

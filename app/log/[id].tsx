@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { View, Text, TextInput, Pressable, StyleSheet, FlatList, KeyboardAvoidingView, Platform } from "react-native";
 import { useLocalSearchParams, useFocusEffect, Stack } from "expo-router";
-import { useVideoPlayer, VideoView } from "expo-video";
+import { Video, ResizeMode } from "expo-av";
 import { supabase } from "@/lib/supabase";
 import { useAuth } from "../_layout";
 import { LogEntry, Comment } from "@/lib/types";
@@ -83,11 +83,16 @@ export default function LogDetailScreen() {
 }
 
 function VideoBlock({ uri }: { uri: string }) {
-  const player = useVideoPlayer(uri, (p) => {
-    p.loop = true;
-    p.play();
-  });
-  return <VideoView player={player} style={styles.video} contentFit="cover" />;
+  return (
+    <Video
+      source={{ uri }}
+      style={styles.video}
+      resizeMode={ResizeMode.COVER}
+      isLooping
+      shouldPlay
+      useNativeControls={false}
+    />
+  );
 }
 
 const styles = StyleSheet.create({
