@@ -43,7 +43,8 @@
           "microphonePermission": "Chronovlog needs microphone access to record sound in your Logs."
         }
       ],
-      "expo-router"
+      "expo-router",
+      "expo-secure-store"
     ],
     "extra": {
       "router": {
