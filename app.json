@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Chronovlog",
+    "slug": "chronovlog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "chronovlog",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B0B0F"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.chronovlog.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Chronovlog needs camera access to record your daily Logs and Zips.",
+        "NSMicrophoneUsageDescription": "Chronovlog needs microphone access to record sound in your Logs.",
+        "NSPhotoLibraryAddUsageDescription": "Chronovlog can save your Logs to your photo library if you choose to."
+      }
+    },
+    "android": {
+      "package": "com.chronovlog.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B0F"
+      },
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Chronovlog needs camera access to record your daily Logs and Zips.",
+          "microphonePermission": "Chronovlog needs microphone access to record sound in your Logs."
+        }
+      ],
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
