@@ -40,7 +40,11 @@
     "extra": {
       "router": {
         "origin": false
+      },
+      "eas": {
+        "projectId": "9a232a9c-b908-429c-9120-f993292dc8a4"
       }
-    }
+    },
+    "owner": "chronovlog"
   }
 }
